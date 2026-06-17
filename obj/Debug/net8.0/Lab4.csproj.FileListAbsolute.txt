@@ -1,0 +1,5 @@
+C:\Users\User\OneDrive\Desktop\Універ\ТСПП\Lab4\obj\Debug\net8.0\Lab4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\Універ\ТСПП\Lab4\obj\Debug\net8.0\Lab4.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\Універ\ТСПП\Lab4\obj\Debug\net8.0\Lab4.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\Універ\ТСПП\Lab4\obj\Debug\net8.0\Lab4.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Універ\ТСПП\Lab4\obj\Debug\net8.0\Lab4.sourcelink.json
