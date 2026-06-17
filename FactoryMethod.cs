@@ -7,9 +7,9 @@ namespace Lab4
         public abstract void GetInfo(); 
     }
     
-    public class Admin : User { public override void GetInfo() => Console.WriteLine("Роль: Адміністратор системи"); }
-    public class Manager : User { public override void GetInfo() => Console.WriteLine("Роль: Менеджер"); }
-    public class Employee : User { public override void GetInfo() => Console.WriteLine("Роль: Звичайний працівник"); }
+    public class Admin : User { public override void GetInfo() => Console.WriteLine("Роль: Адміністратор "); }
+    public class Manager : User { public override void GetInfo() => Console.WriteLine("Роль: Менеджер "); }
+    public class Employee : User { public override void GetInfo() => Console.WriteLine("Роль: Звичайний працівник "); }
 
     public abstract class UserFactory 
     { 
