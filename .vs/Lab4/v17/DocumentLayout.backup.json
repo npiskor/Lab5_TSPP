@@ -7,16 +7,16 @@
       "RelativeMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\\\u0442\u0441\u043F\u043F\\lab4\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|solutionrelative:strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\\\u0442\u0441\u043F\u043F\\lab4\\factorymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|solutionrelative:factorymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\\\u0442\u0441\u043F\u043F\\lab4\\composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|solutionrelative:composite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\\\u0442\u0441\u043F\u043F\\lab4\\factorymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|solutionrelative:factorymethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|c:\\users\\user\\onedrive\\desktop\\\u0443\u043D\u0456\u0432\u0435\u0440\\\u0442\u0441\u043F\u043F\\lab4\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E1E4ED5-B3B0-BE7E-02EC-FF2AF45C22B2}|Lab4.csproj|solutionrelative:strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Strategy.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\\u0423\u043D\u0456\u0432\u0435\u0440\\\u0422\u0421\u041F\u041F\\Lab4\\Strategy.cs",
               "RelativeDocumentMoniker": "Strategy.cs",
@@ -53,20 +53,20 @@
               "RelativeDocumentMoniker": "Composite.cs",
               "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\\u0423\u043D\u0456\u0432\u0435\u0440\\\u0422\u0421\u041F\u041F\\Lab4\\Composite.cs",
               "RelativeToolTip": "Composite.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAwwB0AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-10T06:13:13.753Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "FactoryMethod.cs",
               "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\\u0423\u043D\u0456\u0432\u0435\u0440\\\u0422\u0421\u041F\u041F\\Lab4\\FactoryMethod.cs",
               "RelativeDocumentMoniker": "FactoryMethod.cs",
               "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\\u0423\u043D\u0456\u0432\u0435\u0440\\\u0422\u0421\u041F\u041F\\Lab4\\FactoryMethod.cs",
               "RelativeToolTip": "FactoryMethod.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwAUAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-09T22:59:58.04Z",
               "EditorCaption": ""
@@ -79,7 +79,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\\u0423\u043D\u0456\u0432\u0435\u0440\\\u0422\u0421\u041F\u041F\\Lab4\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAAAC0AAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDcAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-09T23:20:41.507Z",
               "EditorCaption": ""
